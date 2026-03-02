@@ -25,3 +25,9 @@ ENV/
 # OS
 .DS_Store
 Thumbs.db
+
+.env
+venv/
+__pycache__/
+*.json
+powerful-surf-*.json
